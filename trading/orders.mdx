@@ -1,0 +1,75 @@
+---
+title: "Orders: Market Execution & Planned Advanced Order Types"
+sidebarTitle: "Orders"
+description: "Learn how OceanX market orders work, how embedded wallet signing enables one-click execution, and which advanced order types are on the roadmap."
+---
+
+OceanX orders are designed to give you fast, low-friction trade execution without compromising control. This page covers how market orders work today, what the planned limit order experience will look like, and which advanced order types — including Stop Loss, Take Profit, Trailing Stop, and DCA — are on the roadmap.
+
+## Market Orders
+
+Market orders execute immediately using the OceanX routing engine. Place a market order directly through the OceanX interface and the platform handles everything from signing to submission automatically.
+
+<Steps>
+  <Step title="Place the Order">
+    Enter your trade in the OceanX UI — select the asset, size, and hit the buy or sell button.
+  </Step>
+  <Step title="Auto-Sign">
+    Your embedded wallet signs the transaction on-device. No external wallet popup or manual confirmation is required.
+  </Step>
+  <Step title="Simulate">
+    OceanX simulates the transaction to verify expected outcomes before committing.
+  </Step>
+  <Step title="Smart-Route">
+    The routing engine finds the optimal execution path for the order.
+  </Step>
+  <Step title="Submit">
+    The signed, optimized transaction is submitted on-chain. OceanX targets one-block execution where possible.
+  </Step>
+</Steps>
+
+<Note>
+  You never need to manually sign or approve a market order. Embedded wallet signing handles this automatically every time you trade through OceanX.
+</Note>
+
+## Limit Orders
+
+Limit orders are planned. When available, you will be able to set a target price for an order to execute at, placed directly through the OceanX interface and signed automatically by your embedded wallet — no manual confirmation needed.
+
+<Info>
+  Limit order availability will be announced when the feature launches. Check the platform or release notes for updates.
+</Info>
+
+## Planned Order Types
+
+OceanX plans to expand the available order types to give you more tools for managing entries, exits, and risk. The following order types are on the roadmap:
+
+| Order Type | Description |
+|---|---|
+| **Stop Loss** | Automatically exit a position when the price drops to a specified level, limiting downside. |
+| **Take Profit** | Lock in gains by automatically closing a position when the price reaches your target. |
+| **Trailing Stop** | A dynamic stop that moves with the price, protecting profits as the market moves in your favour. |
+| **DCA** | Dollar-cost average into a position by splitting a larger order into scheduled incremental buys. |
+
+<Warning>
+  DCA and other advanced order types are planned features. Details including scheduling options, minimum sizes, and supported assets are still to be confirmed. Do not rely on these features for live trading strategies until they are officially launched.
+</Warning>
+
+---
+
+## FAQ
+
+<AccordionGroup>
+  <Accordion title="Do I need to manually sign every order?">
+    No. OceanX is built around embedded wallet signing and one-click execution. Every order you place through the OceanX interface is automatically signed on-device — no external wallet popups or manual approvals required.
+  </Accordion>
+  <Accordion title="Is DCA available now?">
+    No. DCA is a planned order type. Details will be confirmed and announced in future updates. Keep an eye on the platform and release notes for availability.
+  </Accordion>
+  <Accordion title="When will limit orders be available?">
+    Limit orders are planned but not yet live. An announcement will be made when the feature becomes available.
+  </Accordion>
+  <Accordion title="How does OceanX decide how to route my order?">
+    OceanX uses its own proprietary routing engine to find the optimal execution path for each order. The engine evaluates available liquidity and execution conditions to minimize slippage and improve fill quality. See the [Trading Overview](/trading/overview) for more detail on how routing and MEV protection work.
+  </Accordion>
+</AccordionGroup>

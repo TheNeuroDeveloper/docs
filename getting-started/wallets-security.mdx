@@ -1,0 +1,106 @@
+---
+title: "OceanX Wallet Structure, MPC Security & Best Practices"
+sidebarTitle: "Wallets & Security"
+description: "Understand how OceanX non-custodial MPC wallets work, why passkeys are recommended, and how to protect your account with MFA and recovery methods."
+---
+
+OceanX is built around self-custody from the ground up. Every account comes with two embedded non-custodial wallets — one Solana and one EVM-compatible — secured by Multi-Party Computation (MPC) infrastructure provided by Privy. This page explains how that infrastructure protects your assets, what security options you should configure, and the boundaries of OceanX's access to your funds.
+
+## Your wallet setup
+
+When you create an OceanX account, the platform automatically provisions:
+
+| Wallet | Purpose |
+|--------|---------|
+| Solana wallet | Trading and asset management on the Solana network |
+| EVM-compatible wallet | Trading across Ethereum, Base, Arbitrum, Optimism, Polygon, BNB Chain, Avalanche, and other supported EVM chains |
+
+You do not need to generate these wallets manually or back up a seed phrase to get started. Your wallets are live and ready to receive funds as soon as your account is created.
+
+## How MPC wallet infrastructure works
+
+OceanX uses MPC — Multi-Party Computation — through Privy's embedded wallet infrastructure. Instead of storing a single private key in one location, MPC splits signing authority into multiple secure key shares distributed across separate systems.
+
+This architecture delivers several concrete benefits:
+
+<CardGroup cols={2}>
+  <Card title="No single point of failure" icon="shield-halved" href="/getting-started/wallets-security">
+    Because no complete private key exists in one place, there is no single target for attackers to compromise.
+  </Card>
+  <Card title="Smoother signing experience" icon="bolt" href="/getting-started/wallets-security">
+    Transactions are signed securely in the background — no repeated wallet popup approvals for every on-chain action.
+  </Card>
+  <Card title="Flexible recovery options" icon="rotate-left" href="/getting-started/wallets-security">
+    MPC architecture supports multiple recovery pathways, making it easier to regain access without a seed phrase.
+  </Card>
+  <Card title="True self-custody" icon="key" href="/getting-started/wallets-security">
+    OceanX cannot access, freeze, or move your funds. You remain the sole authorized party for your wallets.
+  </Card>
+</CardGroup>
+
+## Passkeys: the recommended login method
+
+Passkeys are the most secure way to protect your OceanX account. Unlike passwords, passkeys use device-backed cryptographic credentials that cannot be phished or guessed.
+
+Supported passkey methods include:
+
+- **Face ID** — iPhone, iPad, Mac with Face ID
+- **Touch ID** — MacBook, supported iPhone and iPad models
+- **Windows Hello** — fingerprint, facial recognition, or PIN on Windows devices
+- **Hardware security keys** — FIDO2-compatible devices (e.g., YubiKey)
+
+<Tip>
+  Register passkeys on at least two devices — for example, your phone and your laptop. This ensures you can always log in even if you lose one device.
+</Tip>
+
+## Additional security settings
+
+Beyond passkeys, configure all available security layers to protect your account:
+
+<Steps>
+  <Step title="Enable MFA">
+    Turn on multi-factor authentication in your account security settings. MFA adds a second verification step that must be completed even if someone obtains your password.
+  </Step>
+  <Step title="Set up recovery methods">
+    Add at least one recovery method — such as a backup email or recovery code — so you can restore access if your primary login method becomes unavailable.
+  </Step>
+  <Step title="Review trusted devices">
+    Periodically audit the list of trusted devices linked to your account and remove any you no longer recognize or use.
+  </Step>
+  <Step title="Secure your email">
+    Your email address is used for account verification and recovery. Use a strong, unique password for your email account and enable MFA there as well.
+  </Step>
+</Steps>
+
+## What OceanX can and cannot do
+
+OceanX operates as a non-custodial platform. The table below clarifies the boundaries:
+
+| Action | OceanX |
+|--------|--------|
+| Access your wallet | ❌ Cannot |
+| Freeze or lock your funds | ❌ Cannot |
+| Transfer assets on your behalf | ❌ Cannot |
+| Recover your account via support | Limited — depends on your configured recovery methods |
+
+<Warning>
+  Never share your password, passkey credentials, private keys, recovery codes, or device access with anyone who claims to represent OceanX. OceanX support will never ask for these. Anyone requesting this information is attempting to steal your funds.
+</Warning>
+
+## Frequently asked questions
+
+<Accordion title="Can OceanX move my funds?">
+  No. OceanX wallets are fully non-custodial. OceanX has no ability to withdraw, transfer, or freeze your assets. All transactions must be authorized by you through your account's signing infrastructure.
+</Accordion>
+
+<Accordion title="Do I need to write down a seed phrase?">
+  No. OceanX's MPC wallet architecture is designed to avoid the traditional seed phrase experience. Wallet export and additional recovery options may be available within the platform where supported — check your wallet settings for current options.
+</Accordion>
+
+<Accordion title="Are passkeys really necessary, or is a password enough?">
+  Passwords alone are vulnerable to phishing, credential stuffing, and data breaches. Passkeys are strongly recommended because they are bound to your device and cannot be intercepted over a network. If your device supports Face ID, Touch ID, or Windows Hello, use a passkey as your primary login method.
+</Accordion>
+
+<Accordion title="What happens if I lose the device my passkey is registered on?">
+  If you registered passkeys on multiple devices or configured a recovery method, you can still log in through those alternatives. This is why setting up a backup passkey and at least one recovery method during account creation is strongly advised.
+</Accordion>

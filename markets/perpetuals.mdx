@@ -1,0 +1,92 @@
+---
+title: "Trade Perpetual Futures Inside OceanX via Hyperliquid"
+sidebarTitle: "Perpetuals"
+description: "Access leveraged perpetual futures markets powered by Hyperliquid — manage positions, track live PnL, and control risk without leaving OceanX."
+---
+
+OceanX Perpetuals bring the full power of perpetual futures trading directly into the OceanX platform, powered by Hyperliquid. This page covers how to open and manage perpetual positions, what tools are available in the trading interface, how fees work, and what you need to know about leverage risk before you trade.
+
+<Warning>
+  **Leverage amplifies both gains and losses.** Perpetual futures are complex instruments. Trading with leverage means your position can be liquidated if the market moves against you — you may lose your entire margin. Only trade with capital you can afford to lose, and make sure you fully understand how leverage and liquidation work before placing any order.
+</Warning>
+
+## Trade Without Switching Interfaces
+
+OceanX routes your perpetual trades through Hyperliquid's infrastructure, so you never need to leave the OceanX dashboard or manage a separate account. Connect your OceanX wallet once and you have direct access to perpetuals alongside the rest of your portfolio.
+
+## Trading Interface Features
+
+The OceanX perpetuals interface gives you everything you need to find, enter, and manage leveraged positions:
+
+<CardGroup cols={2}>
+  <Card title="Market Selection" icon="magnifying-glass" href="markets/perpetuals">
+    Browse available perpetual markets and switch between assets without leaving the trading view.
+  </Card>
+  <Card title="Order Entry" icon="pen-to-square" href="trading/orders">
+    Place market, limit, and other order types directly from the OceanX interface.
+  </Card>
+  <Card title="Leverage Controls" icon="sliders" href="markets/perpetuals">
+    Adjust leverage for each position before you enter a trade. The interface shows your liquidation price in real time.
+  </Card>
+  <Card title="Order Book" icon="list-ol" href="trading/orders">
+    View live bid and ask depth to inform your entries and exits.
+  </Card>
+  <Card title="Charting" icon="chart-candlestick" href="trading/token-pages">
+    Analyse price action with integrated charting tools without switching to an external platform.
+  </Card>
+  <Card title="Position Management" icon="table-columns" href="trading/portfolio">
+    Monitor all open positions, add or reduce size, and set stop-loss or take-profit levels from one panel.
+  </Card>
+  <Card title="Live PnL" icon="arrow-trend-up" href="trading/portfolio">
+    Track unrealised and realised profit and loss in real time across all your open perpetual positions.
+  </Card>
+  <Card title="Position History" icon="clock-rotate-left" href="trading/portfolio">
+    Review closed trades, funding payments, and liquidations in your full position history log.
+  </Card>
+</CardGroup>
+
+## How to Open a Perpetual Position
+
+<Steps>
+  <Step title="Open the Perpetuals market">
+    Navigate to **Markets → Perpetuals** in the OceanX sidebar. Select the asset pair you want to trade from the market list.
+  </Step>
+  <Step title="Set your leverage">
+    Use the leverage slider or input field to choose your desired multiplier. Review the estimated liquidation price that appears before you proceed.
+  </Step>
+  <Step title="Enter your order details">
+    Choose an order type (market or limit), enter your position size, and optionally set a take-profit or stop-loss price.
+  </Step>
+  <Step title="Review and confirm">
+    Check the order summary — including fees, margin required, and liquidation price — then confirm to submit the order to Hyperliquid.
+  </Step>
+  <Step title="Monitor your position">
+    Your open position appears in the position panel with live PnL, margin ratio, and liquidation price. Adjust or close it at any time.
+  </Step>
+</Steps>
+
+## Fees
+
+Hyperliquid's standard trading fees apply to all perpetual orders placed through OceanX. You can see the exact fee for any order in the order confirmation panel before you submit, and all historical fees are recorded in your position history.
+
+<Tip>
+  Hyperliquid uses a maker/taker fee model. Placing limit orders that rest on the order book typically earns a lower (or negative) fee compared to market orders that consume liquidity immediately.
+</Tip>
+
+## Frequently Asked Questions
+
+<Accordion title="Who charges the trading fees — OceanX or Hyperliquid?">
+  Fees are charged by Hyperliquid and are passed through without markup in the OceanX interface. The applicable fee rate is always shown before you confirm an order.
+</Accordion>
+
+<Accordion title="What is liquidation and how do I avoid it?">
+  Liquidation occurs when your position's losses reduce your margin below the maintenance margin threshold. At that point, Hyperliquid automatically closes your position to prevent your balance from going negative. To reduce liquidation risk, use lower leverage, keep spare collateral in your margin account, and use stop-loss orders to exit before the liquidation price is reached.
+</Accordion>
+
+<Accordion title="Can I trade perpetuals on mobile?">
+  OceanX is designed to work across devices. The full perpetuals interface — including charts, order entry, and position management — is accessible from any screen size.
+</Accordion>
+
+<Accordion title="Is a separate Hyperliquid account required?">
+  No. OceanX handles the connection to Hyperliquid in the background. You trade entirely from your OceanX wallet and dashboard.
+</Accordion>

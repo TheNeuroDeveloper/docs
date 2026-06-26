@@ -1,0 +1,111 @@
+{
+  "projectType": "saas",
+  "projectName": "OceanX",
+  "projectDescription": "OceanX is an all-in-one non-custodial trading, research, and market intelligence platform for digital asset traders.",
+  "theme": "luma",
+  "primaryColor": "#00B8FF",
+  "lightColor": "#EAF8FF",
+  "darkColor": "#06111F",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "getting-started/overview",
+              "getting-started/creating-account",
+              "getting-started/wallets-security",
+              "getting-started/funding-wallet",
+              "getting-started/fees-cashback-referrals",
+              "getting-started/supported-regions"
+            ]
+          },
+          {
+            "group": "Trading",
+            "pages": [
+              "trading/overview",
+              "trading/scout",
+              "trading/token-pages",
+              "trading/orders",
+              "trading/portfolio",
+              "trading/intel",
+              "trading/alerts"
+            ]
+          },
+          {
+            "group": "Markets",
+            "pages": [
+              "markets/perpetuals",
+              "markets/xstocks",
+              "markets/yield",
+              "markets/predict"
+            ]
+          },
+          {
+            "group": "Research",
+            "pages": [
+              "research/overview",
+              "research/ai-assistant",
+              "research/workspaces"
+            ]
+          },
+          {
+            "group": "Social & Rewards",
+            "pages": [
+              "social/overview",
+              "social/profiles",
+              "social/groups",
+              "social/voice",
+              "rewards/xp",
+              "rewards/quests",
+              "rewards/competitions",
+              "rewards/seasons",
+              "rewards/leaderboards"
+            ]
+          },
+          {
+            "group": "Reference",
+            "pages": [
+              "misc/security",
+              "misc/token",
+              "misc/faq",
+              "misc/changelog"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Scout — realtime discovery for new launches, migrations, and trending assets",
+    "One-click trading with embedded non-custodial wallets (Solana + EVM)",
+    "Portfolio tracking with realized/unrealized PnL, win rate, and performance analytics",
+    "Intel — wallet monitoring, smart-money labels, and custom activity alerts",
+    "AI-powered Research with workspaces for token, wallet, and market analysis",
+    "Perpetuals trading via Hyperliquid integration",
+    "xStocks — tokenized equities (coming soon)",
+    "Social layer with profiles, token rooms, groups, and voice rooms",
+    "XP and tiered cashback system (Ripple → Poseidon, 0–60% cashback)",
+    "Three-level referral network (30% / 3% / 2%)"
+  ],
+  "publicApiSurface": [
+    "Scout views: Latest, Graduating, Graduated, Trending, Top, Boosted, Metas",
+    "Token page analytics: chart, trades, holders, safety analysis, positions, chat",
+    "Order types: market orders (live), limit/stop/TP/DCA (planned)",
+    "Portfolio metrics: PnL, win rate, hold time, timeframes (24h/7d/30d/90d/Lifetime)",
+    "Intel: wallet tracking, labels (Whale, Smart Money, KOL, etc.), custom alerts",
+    "Research AI Assistant: token analysis, wallet research, market summaries",
+    "Research Workspaces: named sessions for organized research",
+    "Social profiles: username, avatar, badges, XP tier, social links",
+    "Groups: open or invite-only trading communities",
+    "Voice rooms: open or invite-only realtime audio",
+    "Rewards: XP, quests (daily/trading/referral/social), competitions, seasons, leaderboards",
+    "Cashback tiers: Ripple (0%) through Poseidon (60%)",
+    "Referral network: Level 1 (30%), Level 2 (3%), Level 3 (2%)",
+    "Perpetuals: powered by Hyperliquid, with leverage, order book, and position management",
+    "Embedded wallets: Privy-powered MPC, passkey login, email auth"
+  ]
+}

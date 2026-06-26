@@ -1,0 +1,92 @@
+---
+title: "Funding Your OceanX Wallet: Deposits and Withdrawals"
+sidebarTitle: "Fund Wallet"
+description: "Deposit crypto to your Solana or EVM wallet by copying your OceanX address, send from any exchange or wallet, and withdraw to external wallets at any time."
+---
+
+Before you can trade on OceanX, you need to send assets to your embedded wallets. OceanX provisions one Solana wallet and one EVM-compatible wallet for every account, and you fund them the same way you would any non-custodial wallet — by sending assets from an exchange or external wallet to your OceanX deposit address. This page covers how to make deposits, which networks are supported, how withdrawals work, and what to expect from fiat on-ramp options.
+
+## Deposit assets
+
+<Steps>
+  <Step title="Open your wallet or portfolio">
+    In OceanX, navigate to the **Wallet** or **Portfolio** section. Look for the deposit or funding option for the wallet you want to top up.
+  </Step>
+  <Step title="Select a network">
+    Choose the network that matches the assets you are sending. Select **Solana** if you are sending SOL or Solana-based tokens, or choose the appropriate EVM chain (e.g., Ethereum, Base, Arbitrum) if you are sending EVM-compatible assets.
+
+    <Warning>
+      Always confirm the network before sending. Sending assets over the wrong network may result in permanent loss of funds. For example, do not send an ERC-20 token to your Solana address.
+    </Warning>
+  </Step>
+  <Step title="Copy your deposit address">
+    OceanX displays your wallet address for the selected network. Copy it carefully — use the copy button rather than typing the address manually.
+  </Step>
+  <Step title="Send assets from your source wallet or exchange">
+    Paste your OceanX wallet address into the withdrawal form on your exchange or external wallet. Confirm the network matches, set the amount, and submit the transaction.
+
+    <Note>
+      Deposits require on-chain confirmations before they appear in your OceanX balance. Confirmation times vary by network — Solana typically confirms in seconds, while Ethereum mainnet may take a few minutes.
+    </Note>
+  </Step>
+</Steps>
+
+## Supported networks
+
+OceanX supports Solana and a broad range of EVM-compatible chains. Use the table below to identify which network to select for common assets:
+
+| Network | Type | Common assets |
+|---------|------|---------------|
+| Solana | Solana | SOL, USDC (Solana), SPL tokens |
+| Ethereum | EVM | ETH, ERC-20 tokens, USDC, USDT |
+| Base | EVM | ETH (Base), ERC-20 tokens |
+| Arbitrum | EVM | ETH (Arbitrum), ERC-20 tokens |
+| Optimism | EVM | ETH (Optimism), ERC-20 tokens |
+| Polygon | EVM | MATIC, ERC-20 tokens |
+| BNB Chain | EVM | BNB, BEP-20 tokens |
+| Avalanche | EVM | AVAX, ERC-20 tokens |
+
+<Info>
+  Supported networks may expand as OceanX adds new integrations. Check the wallet section of the platform for the most current list of supported chains.
+</Info>
+
+## Withdrawals
+
+Because OceanX is non-custodial, you can withdraw your assets to any external wallet at any time. OceanX does not custody your funds or impose withdrawal holds.
+
+To withdraw:
+
+1. Navigate to your **Wallet** in OceanX.
+2. Select the asset and network you want to withdraw from.
+3. Enter the destination address.
+4. Confirm and sign the transaction.
+
+All withdrawals are signed by your embedded wallet. OceanX has no ability to block or reverse outgoing transactions once they are submitted on-chain.
+
+## Fiat on-ramp
+
+<Info>
+  Fiat on-ramp support — allowing you to buy crypto directly with a bank card or bank transfer — is planned for a future release. Availability, supported payment methods, and jurisdiction coverage will depend on the integrated fiat provider. Check the OceanX platform or announcements for launch details.
+</Info>
+
+## Frequently asked questions
+
+<Accordion title="Can I deposit directly from a centralized exchange?">
+  Yes. As long as the exchange supports the asset and network you are depositing to, you can withdraw from the exchange directly to your OceanX wallet address. Always verify the network matches before confirming the withdrawal on the exchange side.
+</Accordion>
+
+<Accordion title="Does OceanX charge a fee for deposits?">
+  OceanX does not charge a platform fee for deposits. Standard network (gas) fees apply to all on-chain transactions and are paid to the network, not to OceanX. The amount varies by network and current congestion.
+</Accordion>
+
+<Accordion title="Can I buy crypto with fiat currency on OceanX?">
+  Fiat on-ramp functionality is planned but not yet available. Until then, purchase crypto on a centralized exchange and deposit it to your OceanX wallet using the steps above.
+</Accordion>
+
+<Accordion title="How long do deposits take to appear?">
+  Deposit times depend on the network. Solana transactions typically confirm in under 30 seconds. Ethereum mainnet transactions may take 1–5 minutes depending on network congestion. Layer 2 networks like Base, Arbitrum, and Optimism are generally fast, usually confirming within seconds to a minute.
+</Accordion>
+
+<Accordion title="What should I do if my deposit hasn't arrived?">
+  First, locate the transaction hash from the sending wallet or exchange and check it on a block explorer for the relevant network. Confirm the transaction has been broadcast and is receiving confirmations. If the transaction is confirmed on-chain but not reflected in OceanX, contact OceanX support with the transaction hash.
+</Accordion>

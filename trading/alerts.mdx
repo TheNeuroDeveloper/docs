@@ -1,0 +1,84 @@
+---
+title: "Alerts: Wallet, Token & Market Condition Notifications"
+sidebarTitle: "Alerts"
+description: "Configure criteria-based alerts in OceanX for wallet activity, token events, and market conditions — delivered via push, Telegram, Discord, and email."
+---
+
+Alerts in OceanX notify you of wallet activity, token events, and market conditions you care about — so you can act on opportunities without watching the screen all day. This page covers the available alert channels, the types of conditions you can configure, and how alerts work within Scout and Intel specifically.
+
+## Alert Channels
+
+OceanX plans to deliver alerts across multiple notification channels so you can receive updates wherever you work:
+
+| Channel | Description |
+|---|---|
+| **Push Notifications** | In-app and mobile push alerts for real-time notifications on your device. |
+| **Telegram** | Receive alert messages directly in a Telegram bot or group. |
+| **Discord** | Route alerts to a Discord server channel via webhook integration. |
+| **Email** | Get alert digests or instant notifications delivered to your inbox. |
+
+<Info>
+  All notification channels are planned features launching in phases. Scout currently supports sound alerts. Additional channels will be announced as they become available.
+</Info>
+
+## Example Alert Conditions
+
+OceanX is designed to support flexible, criteria-based alerts. You will be able to create alerts for a wide range of on-chain and market events, including:
+
+<AccordionGroup>
+  <Accordion title="Wallet Activity Alerts">
+    - A tracked wallet buys more than a set amount
+    - A tracked wallet sells more than a set amount
+    - A wallet enters a new token position for the first time
+    - A developer wallet launches a new token
+    - A whale wallet enters or exits a significant position
+  </Accordion>
+  <Accordion title="Market Condition Alerts">
+    - A token's market cap crosses a defined threshold (up or down)
+    - Trading volume spikes above a set level
+    - A token completes a migration event
+    - Price moves a specified percentage within a time window
+  </Accordion>
+  <Accordion title="Portfolio & Watchlist Alerts">
+    - A token in your watchlist moves significantly
+    - A portfolio position reaches a profit target
+    - Your overall or per-position PnL crosses a defined level (profit or loss)
+  </Accordion>
+</AccordionGroup>
+
+## Scout Alerts
+
+Scout currently supports **sound alerts** to flag activity on tokens you are monitoring in the discovery terminal. Sound alerts trigger based on Scout activity and require no additional configuration beyond enabling them.
+
+Additional notification channels for Scout — including push, Telegram, Discord, and email — are planned and will be added in future releases.
+
+## Intel Alerts
+
+Intel alerts are designed specifically for **wallet and activity monitoring**. Configure alerts against tracked wallets and criteria such as buy/sell thresholds, new token entries, developer launches, and PnL crossings. Intel alerts will be delivered through the same notification channels listed above once those channels are live.
+
+<Tip>
+  Pairing Intel alerts with wallet labels (Whale, Smart Money, Insider, KOL) lets you filter signal from noise — only get notified when the wallets that matter to your strategy take action.
+</Tip>
+
+<Note>
+  For full details on how Intel tracks wallet activity and what criteria you can set, see the [Intel](/trading/intel) page.
+</Note>
+
+---
+
+## FAQ
+
+<AccordionGroup>
+  <Accordion title="Are alerts live right now?">
+    Alert functionality is launching in phases. Scout currently supports sound alerts. Criteria-based alerts with push, Telegram, Discord, and email delivery are planned and will roll out progressively. Check the platform and release notes for current availability.
+  </Accordion>
+  <Accordion title="Can I connect Telegram or Discord for alerts?">
+    Telegram, Discord, push notifications, and email are all planned notification channels for OceanX alerts. They are not yet live. Updates will be announced when each channel becomes available.
+  </Accordion>
+  <Accordion title="Can I set multiple alert conditions at once?">
+    Yes. OceanX plans to support multiple simultaneous alerts across different wallets, tokens, and market conditions, each with their own independently configured criteria and notification channels.
+  </Accordion>
+  <Accordion title="Where do I go to manage my alerts?">
+    Alert management will be accessible through the Alerts section of OceanX. Scout and Intel each surface relevant alert controls within their own interfaces for quick access when monitoring specific tokens or wallets.
+  </Accordion>
+</AccordionGroup>

@@ -1,0 +1,81 @@
+---
+title: "OceanX Trading: Execution, Routing & MEV Protection"
+sidebarTitle: "Overview"
+description: "Learn how OceanX combines embedded wallets, smart routing, and MEV protection to deliver fast, one-click trade execution for digital asset traders."
+---
+
+OceanX is an all-in-one non-custodial trading and market intelligence platform built for digital asset traders who need speed and reliability. This page covers how the OceanX execution engine works — from one-click order placement through smart routing and MEV protection — so you understand exactly what happens when you hit the buy or sell button.
+
+## One-Click Execution
+
+OceanX removes the friction of repeated wallet popups and manual confirmations. Your embedded wallet signs every order on-device, so you never leave the interface to approve a transaction. From the moment you place an order, the platform handles everything automatically:
+
+<Steps>
+  <Step title="Simulate">
+    OceanX simulates the transaction to check expected outcomes before committing.
+  </Step>
+  <Step title="Smart-route">
+    The routing engine selects the optimal execution path for your order.
+  </Step>
+  <Step title="Optimize">
+    Execution parameters are tuned to reduce slippage and improve fill quality.
+  </Step>
+  <Step title="Submit">
+    The signed transaction is submitted on-chain. OceanX targets execution within one block where possible.
+  </Step>
+</Steps>
+
+<Note>
+  No manual wallet signing is required. Your embedded wallet handles signing on-device automatically for every trade you place through OceanX.
+</Note>
+
+## OceanX Routing Engine
+
+OceanX uses its own proprietary routing and execution infrastructure — not a generic third-party aggregator. The engine is designed to improve transaction reliability, reduce execution friction, and find optimized paths even during fast-moving market conditions when liquidity and price can shift rapidly between blocks.
+
+## MEV Protection
+
+Maximal Extractable Value (MEV) activity — such as front-running — can result in worse prices and failed transactions. OceanX applies execution optimizations designed to reduce your exposure to these adverse conditions, helping to protect the quality of your fills without requiring any configuration on your part.
+
+## Optimized for Newly Migrated Assets
+
+Newly migrated assets often present unique execution challenges: thin liquidity, rapid price movement, and high competition for block inclusion. OceanX's routing is specifically optimized to handle these conditions, making it well-suited for trading assets shortly after migration.
+
+## Supported Assets
+
+OceanX supports a growing selection of digital assets. Check the platform for the current list of tradable assets and networks.
+
+---
+
+## Explore the Platform
+
+<CardGroup cols={2}>
+  <Card title="Scout" icon="radar" href="/trading/scout">
+    Discover new launches, migrations, and trending tokens in real time.
+  </Card>
+  <Card title="Orders" icon="arrow-right-arrow-left" href="/trading/orders">
+    Learn about market orders, limit orders, and planned order types.
+  </Card>
+  <Card title="Portfolio" icon="chart-pie" href="/trading/portfolio">
+    Track your holdings, PnL, and overall trading performance.
+  </Card>
+  <Card title="Intel" icon="magnifying-glass-chart" href="/trading/intel">
+    Monitor wallet activity and market intelligence in real time.
+  </Card>
+</CardGroup>
+
+---
+
+## FAQ
+
+<AccordionGroup>
+  <Accordion title="Do I need to approve every trade manually?">
+    No. OceanX uses embedded wallet infrastructure to sign orders on-device. You place the trade through the UI and the platform handles signing automatically — no external wallet popups or manual confirmations required.
+  </Accordion>
+  <Accordion title="Are there trading limits on OceanX?">
+    OceanX does not impose platform-level trading limits. Note that third-party providers or external liquidity venues may apply their own limits independent of OceanX.
+  </Accordion>
+  <Accordion title="Are fees shown before I trade?">
+    Yes. Applicable fees are displayed inside the OceanX interface before you confirm a trade, so you can review costs before execution.
+  </Accordion>
+</AccordionGroup>
